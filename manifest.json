@@ -1,0 +1,37 @@
+{
+  "business": "Malbep African Market",
+  "vertical": "retail",
+  "category": "Ethnic market",
+  "city": "Louisville KY",
+  "slug": "malbep-african-market",
+  "art_direction": "Carniceria red + produce green; bold market type",
+  "theme_key": "carniceria-red",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1A1210",
+    "paper": "#FFF8F5",
+    "accent": "#DC2626",
+    "secondary": "#16A34A"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(502) 409-8112",
+    "address": "4111 Murphy Ln Ste 2, Louisville KY 40241",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
